@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codehal - Sign Up</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <main class="wrapper">
+        <div class="container animate-fade-in">
+            
+            <div class="panel panel-left">
+                <div class="brand">
+                    <i class="fa-solid fa-leaf"></i> Codehal
+                </div>
+                <div class="welcome-text">
+                    <h1>Join Us!</h1>
+                    <h2>Create Your Account.</h2>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Beatae, asperiores.</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="panel panel-right">
+                <div class="form-box">
+                    <h2>Sign Up</h2>
+                    <form id="signupForm" novalidate>
+                        
+                        <div class="input-group">
+                            <input type="text" id="signupName" required placeholder=" ">
+                            <label for="signupName">Full Name</label>
+                            <i class="fa-solid fa-user"></i>
+                            <span class="error-msg">Name field cannot be left empty</span>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="email" id="signupEmail" required placeholder=" ">
+                            <label for="signupEmail">Email</label>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span class="error-msg">Please enter a valid email address</span>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="password" id="signupPassword" required placeholder=" ">
+                            <label for="signupPassword">Password</label>
+                            <i class="fa-solid fa-lock"></i>
+                            <span class="error-msg">Password must be at least 6 characters</span>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="remember-me">
+                                <input type="checkbox" required id="terms"> I agree to the terms & conditions
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Sign Up</button>
+
+                        <p class="switch-form">Already have an account? <a href="login.html">Sign in</a></p>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
